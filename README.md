@@ -20,7 +20,9 @@ ShipCODE SENTINAL hỗ trợ người dùng kiểm tra tin nhắn và ảnh, li�
   <img src="https://img.shields.io/badge/React_Native-0.88.2-61DAFB?style=flat&amp;logo=react&amp;logoColor=61DAFB&amp;labelColor=555" alt="React Native 0.88.2" height="20">
 </p>
 
-[Xem slide thuyết trình](https://sentinal-shipcode.vercel.app/#slides/1) · [Hướng dẫn chạy demo](docs/DEMO_GUIDE.md)
+<p align="center">
+  <a href="https://sentinal-shipcode.vercel.app/#slides/1">Xem slide thuyết trình</a> · <a href="docs/DEMO_GUIDE.md">Hướng dẫn chạy demo</a>
+</p>
 
 ## Chạy local
 
