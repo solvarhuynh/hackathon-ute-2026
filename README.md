@@ -2,6 +2,8 @@
 
 **Giải Ba · Hackathon HCM-UTE 2026**
 
+<p align="center"><img src="docs/images/hackathon-third-place.jpg" alt="ShipCODE SENTINAL nhận Giải Ba tại Hackathon HCM-UTE 2026" width="320"></p>
+
 ShipCODE SENTINAL hỗ trợ người dùng kiểm tra tin nhắn và ảnh, liên kết và mã QR, tin tuyển dụng và bản ghi âm trước khi quyết định có nên tin hoặc làm theo. Web, app và bot Telegram dùng chung API phân tích. Nhánh AI Defense có cổng kiểm tra LLM, phê duyệt đề xuất của agent và nhật ký sự kiện.
 
 [Xem slide thuyết trình](https://sentinal-shipcode.vercel.app/#slides/1) · [Hướng dẫn chạy demo](docs/DEMO_GUIDE.md)
