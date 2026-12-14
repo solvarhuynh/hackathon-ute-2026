@@ -1,5 +1,19 @@
 # ShipCODE SENTINAL
 
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19.3.1-61DAFB?style=flat&amp;logo=react&amp;logoColor=61DAFB&amp;labelColor=555" alt="React 19.3.1" height="20">
+  <img src="https://img.shields.io/badge/TypeScript-5.9.3-3178C6?style=flat&amp;logo=typescript&amp;logoColor=3178C6&amp;labelColor=555" alt="TypeScript 5.9.3 (web)" height="20">
+  <img src="https://img.shields.io/badge/Node.js-22.22.2-5FA04E?style=flat&amp;logo=nodedotjs&amp;logoColor=5FA04E&amp;labelColor=555" alt="Node.js 22.22.2" height="20">
+  <img src="https://img.shields.io/badge/Tailwind-4.3.5-06B6D4?style=flat&amp;logo=tailwindcss&amp;logoColor=06B6D4&amp;labelColor=555" alt="Tailwind 4.3.5" height="20">
+  <img src="https://img.shields.io/badge/Vite-8.4.2-646CFF?style=flat&amp;logo=vite&amp;logoColor=646CFF&amp;labelColor=555" alt="Vite 8.4.2" height="20">
+  <br>
+  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat&amp;logo=python&amp;logoColor=3776AB&amp;labelColor=555" alt="Python 3.12" height="20">
+  <img src="https://img.shields.io/badge/FastAPI-0.168.0-009688?style=flat&amp;logo=fastapi&amp;logoColor=009688&amp;labelColor=555" alt="FastAPI 0.168.0" height="20">
+  <img src="https://img.shields.io/badge/PostgreSQL-17.12-4169E1?style=flat&amp;logo=postgresql&amp;logoColor=4169E1&amp;labelColor=555" alt="PostgreSQL 17.12" height="20">
+  <img src="https://img.shields.io/badge/Expo-58.1.3-000020?style=flat&amp;logo=expo&amp;logoColor=white&amp;labelColor=555" alt="Expo 58.1.3" height="20">
+  <img src="https://img.shields.io/badge/React_Native-0.88.2-61DAFB?style=flat&amp;logo=react&amp;logoColor=61DAFB&amp;labelColor=555" alt="React Native 0.88.2" height="20">
+</p>
+
 **Giải Ba · Hackathon HCM-UTE 2026**
 
 <p align="center"><img src="docs/images/hackathon-third-place.jpg" alt="ShipCODE SENTINAL nhận Giải Ba tại Hackathon HCM-UTE 2026" width="720"></p>
