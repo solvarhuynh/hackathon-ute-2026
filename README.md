@@ -1,5 +1,11 @@
 # ShipCODE SENTINAL
 
+**Giải Ba · Hackathon HCM-UTE 2026**
+
+<p align="center"><img src="docs/images/hackathon-third-place.jpg" alt="ShipCODE SENTINAL nhận Giải Ba tại Hackathon HCM-UTE 2026" width="720"></p>
+
+ShipCODE SENTINAL hỗ trợ người dùng kiểm tra tin nhắn và ảnh, liên kết và mã QR, tin tuyển dụng và bản ghi âm trước khi quyết định có nên tin hoặc làm theo. Web, app và bot Telegram dùng chung API phân tích. Nhánh AI Defense có cổng kiểm tra LLM, phê duyệt đề xuất của agent và nhật ký sự kiện.
+
 <p align="center">
   <img src="https://img.shields.io/badge/React-19.3.1-61DAFB?style=flat&amp;logo=react&amp;logoColor=61DAFB&amp;labelColor=555" alt="React 19.3.1" height="20">
   <img src="https://img.shields.io/badge/TypeScript-5.9.3-3178C6?style=flat&amp;logo=typescript&amp;logoColor=3178C6&amp;labelColor=555" alt="TypeScript 5.9.3 (web)" height="20">
@@ -13,12 +19,6 @@
   <img src="https://img.shields.io/badge/Expo-58.1.3-000020?style=flat&amp;logo=expo&amp;logoColor=white&amp;labelColor=555" alt="Expo 58.1.3" height="20">
   <img src="https://img.shields.io/badge/React_Native-0.88.2-61DAFB?style=flat&amp;logo=react&amp;logoColor=61DAFB&amp;labelColor=555" alt="React Native 0.88.2" height="20">
 </p>
-
-**Giải Ba · Hackathon HCM-UTE 2026**
-
-<p align="center"><img src="docs/images/hackathon-third-place.jpg" alt="ShipCODE SENTINAL nhận Giải Ba tại Hackathon HCM-UTE 2026" width="720"></p>
-
-ShipCODE SENTINAL hỗ trợ người dùng kiểm tra tin nhắn và ảnh, liên kết và mã QR, tin tuyển dụng và bản ghi âm trước khi quyết định có nên tin hoặc làm theo. Web, app và bot Telegram dùng chung API phân tích. Nhánh AI Defense có cổng kiểm tra LLM, phê duyệt đề xuất của agent và nhật ký sự kiện.
 
 [Xem slide thuyết trình](https://sentinal-shipcode.vercel.app/#slides/1) · [Hướng dẫn chạy demo](docs/DEMO_GUIDE.md)
 
