@@ -1,6 +1,6 @@
 # ShipCODE SENTINAL
 
-**Giải Ba · Hackathon HCM-UTE 2026**
+## Giải Ba · Hackathon HCM-UTE 2026
 
 <p align="center"><img src="docs/images/hackathon-third-place.jpg" alt="ShipCODE SENTINAL nhận Giải Ba tại Hackathon HCM-UTE 2026" width="720"></p>
 
